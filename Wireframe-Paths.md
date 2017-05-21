@@ -1,4 +1,4 @@
-NOTE: THIS WIKI PAGE WAS WRITTEN WAY BACK IN 2015 FORE WIREFRAME ALPHA. WE ARE CURRENTLY IN THE PROCESS OF UPDATING THESE DOCS HOPEFULLY FOR A JUNE 2017 RELEASE. THANK YOU FOR YOUR PATIENCE.
+NOTE: THIS WIKI PAGE WAS WRITTEN WAY BACK IN 2015 FOR WIREFRAME ALPHA. WE ARE CURRENTLY IN THE PROCESS OF UPDATING THESE DOCS HOPEFULLY FOR A JUNE 2017 RELEASE. THANK YOU FOR YOUR PATIENCE.
 
 #### Wireframe Folder
 This is the main theme folder which holds Wireframe's files. If you download an 📦 archive of the :octocat: `Wireframe` repository, you can rename 📁 `Wireframe-master` to 📁 `wireframe` if you wish. You'll notice there are 2 top-tier folders inside the `wireframe` theme folder. The `wireframe_client` and `wireframe_dev` folders help organize and declutter things.
