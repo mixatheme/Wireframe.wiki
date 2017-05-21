@@ -1,3 +1,5 @@
+NOTE: THIS WIKI PAGE WAS WRITTEN WAY BACK IN 2015 FORE WIREFRAME ALPHA. WE ARE CURRENTLY IN THE PROCESS OF UPDATING THESE DOCS HOPEFULLY FOR A JUNE 2017 RELEASE. THANK YOU FOR YOUR PATIENCE.
+
 ### Bootstrapping
 Wireframe uses WordPress' `functions.php` essentially as its own `bootstrapper` where most of the configuration, setup and default weirdness happens. The `functions.php` file is split up into easy-to-read and well-documented sections:
 
