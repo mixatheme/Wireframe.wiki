@@ -1,3 +1,5 @@
+NOTE: THIS WIKI PAGE WAS WRITTEN WAY BACK IN 2015 FORE WIREFRAME ALPHA. WE ARE CURRENTLY IN THE PROCESS OF UPDATING THESE DOCS HOPEFULLY FOR A JUNE 2017 RELEASE. THANK YOU FOR YOUR PATIENCE.
+
 Child themes only require 1 file to activate successfully: the `style.css` file. Optionally, if you need to overload any Parent theme functions, you can create a `function.php` for your Child theme. **We highly recommend using Child themes**. When you activate and develop with Child themes, your modifications will not be overwritten when the Parent theme gets updated.
 
 ### Contents
