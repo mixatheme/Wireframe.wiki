@@ -1,4 +1,4 @@
-NOTE: THIS WIKI PAGE WAS WRITTEN WAY BACK IN 2015 FORE WIREFRAME ALPHA. WE ARE CURRENTLY IN THE PROCESS OF UPDATING THESE DOCS HOPEFULLY FOR A JUNE 2017 RELEASE. THANK YOU FOR YOUR PATIENCE.
+NOTE: THIS WIKI PAGE WAS WRITTEN WAY BACK IN 2015 FOR WIREFRAME ALPHA. WE ARE CURRENTLY IN THE PROCESS OF UPDATING THESE DOCS HOPEFULLY FOR A JUNE 2017 RELEASE. THANK YOU FOR YOUR PATIENCE.
 
 # Filters
 Many of Wireframe's functionality can be [hooked](http://adambrown.info/p/wp_hooks/hook) with [Filters](https://developer.wordpress.org/reference/functions/add_filter/). Below is the current up-to-date list of Filters available to Child themes. Copy a filter to your Child theme's `functions.php` then modify any of the arguments in the filter.
