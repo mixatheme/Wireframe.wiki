@@ -1,4 +1,4 @@
-NOTE: THESE FAQS WERE WRITTEN WAY BACK IN 2015 FOR INTERNAL WIREFRAME ALPHA. THESE FAQS ARE CURRENTLY BEING UPDATED FOR WIREFRAME 1.0.0-STABLE, HOPEFULLY FOR A JUNE 2017 LAUNCH.
+NOTE: THIS WIKI PAGE WAS WRITTEN WAY BACK IN 2015 FORE WIREFRAME ALPHA. WE ARE CURRENTLY IN THE PROCESS OF UPDATING THESE DOCS HOPEFULLY FOR A JUNE 2017 RELEASE. THANK YOU FOR YOUR PATIENCE.
 
 Questions? You've come to the right place my friend. If you don't see anything here you need, mosey on over to the Issues area (don't forget to search _closed_ issues). Wireframe aims to be community-driven by talented volunteers and likeminded peeps. Play nice 👍 
 
